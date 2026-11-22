@@ -1,6 +1,4 @@
-Hi, I'm Vanesa 👋
-
-I'm a privacy engineer who enjoys building tools that turn privacy rules into code.
+Hi, I'm Vanesa! I'm a privacy engineer for data & AI.
 
 <!---
 vnhercules/vnhercules is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
